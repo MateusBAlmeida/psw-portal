@@ -1,0 +1,30 @@
+2026-07-24T17:30:23.516Z [INFO] Servidor iniciado na porta 3000
+2026-07-24T17:31:36.331Z [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:32:42 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:32:55 [HTTP] ::1 | OPTIONS | /password/change | 204 | 2ms
+2026-07-24 14:32:55 [HTTP] ::1 | POST | /password/change | 401 | 74ms
+2026-07-24 14:34:48 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:37:25 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:37:58 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:39:04 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:40:57 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:41:08 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:41:14 [HTTP] ::1 | OPTIONS | /password/change | 204 | 3ms
+2026-07-24 14:41:14 [HTTP] ::1 | POST | /password/change | 200 | 77ms
+2026-07-24 14:41:19 [HTTP] ::1 | OPTIONS | /password/change | 204 | 0ms
+2026-07-24 14:41:19 [HTTP] ::1 | POST | /password/change | 200 | 38ms
+2026-07-24 14:41:55 [HTTP] ::1 | OPTIONS | /password/change | 204 | 1ms
+2026-07-24 14:41:55 [HTTP] ::1 | POST | /password/change | 200 | 37ms
+2026-07-24 14:45:55 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:46:02 [HTTP] ::1 | OPTIONS | /password/change | 204 | 5ms
+2026-07-24 14:46:02 [HTTP] ::1 | POST | /password/change | 200 | 72ms
+2026-07-24 14:46:32 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:46:41 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:46:42 [HTTP] ::1 | OPTIONS | /password/change | 204 | 2ms
+2026-07-24 14:46:43 [HTTP] ::1 | POST | /password/change | 200 | 82ms
+2026-07-24 14:47:15 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:47:19 [HTTP] ::1 | OPTIONS | /password/change | 204 | 4ms
+2026-07-24 14:47:19 [HTTP] ::1 | POST | /password/change | 401 | 95ms
+2026-07-24 14:47:51 [INFO] Servidor iniciado na porta 3000
+2026-07-24 14:48:40 [HTTP] ::1 | OPTIONS | /password/change | 204 | 3ms
+2026-07-24 14:48:40 [HTTP] ::1 | POST | /password/change | 401 | 77ms
